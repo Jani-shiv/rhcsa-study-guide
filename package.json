@@ -27,7 +27,7 @@
   },
   "homepage": "https://github.com/Jani-shiv/rhcsa-study-guide#readme",
   "dependencies": {
-    "@capacitor/android": "^8.0.2",
+    "@capacitor/android": "^9.2.1",
     "@capacitor/cli": "^8.0.2",
     "@capacitor/core": "^8.0.2",
     "@vercel/analytics": "^2.0.1"
